@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="viewTripRowModel"
+            type="com.journey.app.modules.viewtrip.data.model.ViewTripRowModel" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/linearColumn"
+        style="@style/groupStylewhite_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/linearRow28867877878"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12pxh"
+            android:layout_marginTop="@dimen/_12pxv"
+            android:layout_marginEnd="@dimen/_12pxh"
+            android:baselineAligned="false"
+            android:gravity="start"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/linearColumn28867877878"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_1pxv"
+                android:layout_weight="0.71"
+                android:gravity="start"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtRecyclerView"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:ellipsize="end"
+                    android:gravity="left"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="Lat Long"
+
+                    android:textSize="12sp"
+                    tools:text="@string/msg_28_8678_77_878" />
+
+                <TextView
+                    android:id="@+id/txtStartLocation"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="@dimen/_2pxv"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:ellipsize="end"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="Start Location"
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="Start Location" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearColumntime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.71"
+                android:baselineAligned="false"
+                android:gravity="start|right"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtTime"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:gravity="left"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="@{viewTripRowModel.txtTime}"
+
+                    android:textSize="12sp"
+                    tools:text="@string/lbl_sample_time_start" />
+
+                <TextView
+                    android:id="@+id/txtStartTime"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_3pxv"
+                    android:ellipsize="end"
+                    android:gravity="left"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="Start Time"
+
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="Start Time" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linearRow28867877878One"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12pxh"
+            android:layout_marginTop="@dimen/_14pxv"
+            android:layout_marginEnd="@dimen/_12pxh"
+            android:gravity="start"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/linearColumn28867877878One"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_1pxv"
+                android:layout_weight="0.71"
+                android:gravity="start"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtObjectAdapter"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:ellipsize="end"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="@{viewTripRowModel.txtObjectAdapter}"
+                    android:textAlignment="viewStart"
+                    android:textSize="12sp"
+                    tools:text="@string/msg_28_8678_77_878" />
+
+                <TextView
+                    android:id="@+id/txtEndLocation"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_1pxv"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:ellipsize="end"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="End Location"
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="End Location" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearColumntimeOne"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.71"
+                android:gravity="start|right"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtTimeOne"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:ellipsize="end"
+                    android:gravity="left"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="@{viewTripRowModel.txtTimeOne}"
+
+                    android:textSize="12sp"
+                    tools:text="@string/lbl_sample_time_end" />
+
+                <TextView
+                    android:id="@+id/stopTime"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_3pxv"
+                    android:ellipsize="end"
+                    android:gravity="left"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="Stop Time"
+
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="Stop Time" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linearRowdistance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12pxh"
+            android:layout_marginTop="@dimen/_14pxv"
+            android:layout_marginEnd="@dimen/_12pxh"
+            android:layout_marginBottom="@dimen/_12pxv"
+            android:gravity="start"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/linearColumndistance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.71"
+                android:gravity="start"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtDistance"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:ellipsize="end"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="@{viewTripRowModel.txtDistance}"
+                    android:textAlignment="viewStart"
+                    android:textColor="#056608"
+                    android:textSize="12sp"
+                    tools:text="@string/lbl_sample_distance" />
+
+                <TextView
+                    android:id="@+id/txtDistanceTravel"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_2pxv"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:ellipsize="end"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="Distance Travelled"
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="Distance Travelled" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearColumnduration"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="0.71"
+                android:gravity="start"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtDuration"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:gravity="left"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="@{viewTripRowModel.txtDuration}"
+
+                    android:textColor="#056608"
+                    android:textSize="12sp"
+                    tools:text="@string/lbl_sample_duration" />
+
+                <TextView
+                    android:id="@+id/txtTravelDuration"
+                    style="@style/Widget.AppCompat.TextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_2pxv"
+                    android:ellipsize="end"
+                    android:gravity="left"
+                    android:letterSpacing="0.0"
+                    android:singleLine="true"
+                    android:text="Travel Duration"
+
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="Travel Duration" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</layout>

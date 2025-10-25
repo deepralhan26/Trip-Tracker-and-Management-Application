@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable name="splashSceneVM" type="com.journey.app.modules.splashscene.data.viewmodel.SplashSceneVM"/>
+    </data>
+    <FrameLayout android:id="@+id/frameSplashScene"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent" style="@style/groupStylewhite_A700"/>
+</layout>

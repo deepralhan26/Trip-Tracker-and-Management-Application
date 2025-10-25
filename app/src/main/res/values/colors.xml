@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+<color name="gray_600">#72777a</color>
+<color name="gray_400">#b8bdbd</color>
+<color name="blue_700">#2081c3</color>
+<color name="gray_901">#111313</color>
+<color name="red_800">#d42015</color>
+<color name="gray_900">#1f2223</color>
+<color name="gray_200">#eeeeee</color>
+<color name="gray_300">#e3e4e5</color>
+<color name="gray_100">#f5f5f5</color>
+<color name="bluegray_900">#293a3a</color>
+<color name="gray_400_38">#38b0b0b0</color>
+<color name="teal_600">#179778</color>
+<color name="black_900">#090a0a</color>
+<color name="bluegray_400">#7c878b</color>
+<color name="teal_900">#0e5b48</color>
+<color name="black_901">#000000</color>
+<color name="black_900_19">#19000000</color>
+<color name="white_A700">#ffffff</color>
+<color name="bluegray_901">#333333</color>
+<color name="ic_launcher_background">#FFFFFF</color>
+</resources>

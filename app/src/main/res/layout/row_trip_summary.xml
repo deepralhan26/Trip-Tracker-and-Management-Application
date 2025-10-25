@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable name="tripSummaryRowModel" type="com.journey.app.modules.tripsummary.data.model.TripSummaryRowModel"/>
+    </data>
+    <LinearLayout android:id="@+id/linearROWvIEW"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" android:orientation="horizontal">
+        <LinearLayout android:gravity="start"
+            android:id="@+id/linearColumn28867877878"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_1pxv"
+            android:layout_weight="0.71" android:layout_width="0dp" android:orientation="vertical">
+            <TextView android:ellipsize="end"
+                android:id="@+id/txtStartLatLong"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_10pxh"
+                android:layout_width="match_parent"
+                android:letterSpacing="0.0" android:singleLine="true"
+                android:text="@{tripSummaryRowModel.txtStartLatLong}"
+                style="@style/txtRobotosemibold12" tools:text="@string/lbl_sample_coordinates_short"/>
+
+            <TextView
+                android:id="@+id/txtStartLocation"
+                style="@style/txtRobotoromanregular12"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:layout_marginTop="@dimen/_2pxv"
+                android:layout_marginEnd="@dimen/_10pxh"
+                android:ellipsize="end"
+                android:letterSpacing="0.0"
+                android:singleLine="true"
+                android:text="@{tripSummaryRowModel.txtStartLocation}"
+                tools:text="@string/lbl_start_location" />
+        </LinearLayout>
+        <LinearLayout android:gravity="start"
+            android:id="@+id/linearColumntime"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.29" android:layout_width="0dp" android:orientation="vertical">
+            <TextView android:ellipsize="end" android:id="@+id/txtTime"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_8pxh"
+                android:layout_width="match_parent"
+                android:letterSpacing="0.0" android:singleLine="true"
+                android:text="@{tripSummaryRowModel.txtTime}"
+                style="@style/txtRobotosemibold12" tools:text="@string/lbl_sample_time_start"/>
+
+            <TextView
+                android:id="@+id/txtStartTime"
+                style="@style/txtRobotoromanregular12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_3pxv"
+                android:ellipsize="end"
+                android:letterSpacing="0.0"
+                android:singleLine="true"
+                android:text="@{tripSummaryRowModel.txtStartTime}"
+                tools:text="@string/lbl_start_time" />
+        </LinearLayout>
+    </LinearLayout>
+</layout>
